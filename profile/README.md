@@ -14,7 +14,7 @@
 
 Sapper attacks upgrades and role changes to the contracts you register, on a private copy of the chain, while your bounty pot is funded. When an attack works, three to five staked Checkers replay it from scratch, and a majority must confirm it before any bounty can be paid. Your team gets the proof first, with time to contest the severity. Sapper currently runs every Checker and decides disputes.
 
-You can register contracts on Robinhood Chain today, with bounty pots in USDG. Elysium, Kinetiq's L2 for Hyperliquid, follows with the Elysium release, and $SAPR will launch there.
+You can register contracts on Robinhood Chain today, with bounty pots in USDG. Sapper comes to Elysium, Kinetiq's L2 for Hyperliquid, with the Elysium release, and $SAPR is live there now at [`0xCf8d755428aD4000e3A173e0aa087c0df06e94B9`](https://elysium.kinetiq.xyz/token/0xCf8d755428aD4000e3A173e0aa087c0df06e94B9).
 
 <p align="center">
   <img src="architecture.svg" alt="Scout detects a change, Breaker tests it on a private fork, staked Checkers replay it, Sorter rates it, Fixer drafts a patch and Payer settles from the bounty pot on Robinhood Chain" width="100%">
