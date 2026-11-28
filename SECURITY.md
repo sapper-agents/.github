@@ -24,7 +24,7 @@ We credit reporters in the release notes unless you ask us not to.
 
 ## Scope
 
-In scope: the contracts in [sapper-contracts](https://github.com/sapper-agents/sapper-contracts), the replay engine in [sapper-replay](https://github.com/sapper-agents/sapper-replay), and the services behind [sapperagents.com](https://sapperagents.com).
+In scope: the contracts in [sapper-contracts](https://github.com/sapper-agents/sapper-contracts), the replay engine in [sapper-replay](https://github.com/sapper-agents/sapper-replay), the packages in [sapper-sdk](https://github.com/sapper-agents/sapper-sdk), [sapper-action](https://github.com/sapper-agents/sapper-action), [claude-plugin](https://github.com/sapper-agents/claude-plugin), and the services behind [sapperagents.com](https://sapperagents.com).
 
 Out of scope: findings that need a compromised owner key, social engineering of Sapper staff, denial of service through volume alone, and reports produced only by automated scanners without a working reproduction.
 

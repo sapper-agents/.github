@@ -11,7 +11,7 @@ Thank you for helping. This guide applies to every public Sapper repository; eac
 
 1. Fork the repository and create a branch from `main`.
 2. Keep each pull request to one change. Add or update tests that prove it.
-3. Run the full test suite locally. Contract changes must pass `forge test`, including fuzz and invariant suites; TypeScript changes must pass `bun test` and `tsc --noEmit`.
+3. Run the full test suite locally, with the commands in the repository's README and CI. Contract changes must pass `forge test`, including fuzz and invariant suites; TypeScript changes must pass their tests and `tsc --noEmit`; Python changes must pass `pytest`.
 4. Write commit messages in the imperative mood, lowercase, under 72 characters: `fix rounding in checker share`.
 5. Sign your commits. We accept SSH or GPG signatures; unsigned commits cannot be merged.
 6. Open the pull request with the template filled in. A maintainer reviews within a few business days.
