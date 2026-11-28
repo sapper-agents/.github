@@ -36,7 +36,7 @@ Every repository above is open source under the MIT license. Sapper runs its age
 
 - **You set the rules.** Each watched contract carries the rules you declare, such as "vault assets never fall below deposits".
 - **Nothing touches your live contracts.** All testing runs on a fork pinned to the block where the change landed.
-- **You pay for proof.** A finding pays only once staked Checkers have replayed it from scratch and a majority has confirmed it. Low findings pay zero by default.
+- **You pay for proof.** Bounties pay only for confirmed findings. Low findings pay zero by default.
 - **Your funds stay yours.** Anything not locked for an open finding can be withdrawn at any time.
 - **Findings stay private.** Reproductions are sealed to your disclosure key, and until you mark a finding resolved, public records show only its fingerprint.
 
