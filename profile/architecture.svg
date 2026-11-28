@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
   <title id="title">How Sapper works</title>
-  <desc id="desc">Scout detects a change to a registered contract. Breaker tests it on a private fork. Staked Checkers, separate from the Breaker, replay it from scratch. Sorter rates it, Fixer seals a private disclosure, and Payer settles the bounty from the owner's pot on Robinhood Chain.</desc>
+  <desc id="desc">Scout detects a change to a registered contract. Breaker tests it on a private fork. Three to five staked Checkers, separate from the Breaker, replay it from scratch, and the majority decides. Sorter rates the finding and Fixer drafts a patch, with pause transaction data for urgent findings. Payer settles the bounty from the owner's pot on Robinhood Chain after the review window. Sapper runs the whole crew today.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0L10 5L0 10z" fill="#57c9b9"/>
@@ -56,8 +56,8 @@
     <rect class="card" width="150" height="120" rx="12"/>
     <rect class="accent" x="18" y="22" width="18" height="3" rx="1.5"/>
     <text x="18" y="54" class="name">Checkers</text>
-    <text x="18" y="78" class="job">Staked, replay the</text>
-    <text x="18" y="96" class="job">attack from scratch</text>
+    <text x="18" y="78" class="job">3 to 5 replay it,</text>
+    <text x="18" y="96" class="job">majority decides</text>
   </g>
 
   <g transform="translate(718 96)">
@@ -72,8 +72,8 @@
     <rect class="card" width="130" height="120" rx="12"/>
     <rect class="accent" x="18" y="22" width="18" height="3" rx="1.5"/>
     <text x="18" y="54" class="name">Fixer</text>
-    <text x="18" y="78" class="job">Drafts a fix and</text>
-    <text x="18" y="96" class="job">seals the proof</text>
+    <text x="18" y="78" class="job">Drafts a patch,</text>
+    <text x="18" y="96" class="job">a pause if urgent</text>
   </g>
 
   <g transform="translate(1036 96)">
@@ -94,7 +94,7 @@
   <g transform="translate(376 236)">
     <rect width="316" height="46" rx="10" fill="#0e191d" stroke="#57c9b9" stroke-width="1" stroke-dasharray="3 3"/>
     <text x="16" y="20" class="eyebrow">FORK LAB</text>
-    <text x="16" y="37" class="job">Private copy of the chain, pinned to the change block</text>
+    <text x="16" y="37" class="job">Private copy of the chain at the change block</text>
   </g>
 
   <text x="40" y="360" class="eyebrow">ON ROBINHOOD CHAIN · SETTLED IN USDG</text>
@@ -112,12 +112,12 @@
   </g>
   <g transform="translate(520 404)">
     <text class="chain">Checker network</text>
-    <text y="24" class="chainjob">Stakes, commit and reveal</text>
-    <text y="42" class="chainjob">votes, slashing</text>
+    <text y="24" class="chainjob">Staked votes, committed</text>
+    <text y="42" class="chainjob">then revealed</text>
   </g>
   <g transform="translate(736 404)">
     <text class="chain">Settlement gate</text>
-    <text y="24" class="chainjob">Finding lifecycle, review</text>
+    <text y="24" class="chainjob">Each finding's review</text>
     <text y="42" class="chainjob">window and disputes</text>
   </g>
   <g transform="translate(952 404)">
@@ -132,7 +132,8 @@
   <path class="link" d="M1098 216V330H330V376"/>
   <path class="link" d="M1010 330V376"/>
 
-  <g transform="translate(52 504)">
-    <text class="job">Payouts split 80% to worker operators (Sapper, until outside operators join), 10% to the treasury, 5% to the agreeing Checkers and 5% to a reserve.</text>
+  <g transform="translate(52 494)">
+    <text class="job">Each payout splits four ways: 80% to the workers, 10% to Sapper's treasury, 5% to the Checkers in the majority and 5% held in a separate buffer contract.</text>
+    <text y="19" class="job">Sapper runs the whole crew today, every Checker included, so the worker and Checker shares go to Sapper.</text>
   </g>
 </svg>

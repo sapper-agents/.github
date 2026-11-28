@@ -9,7 +9,7 @@ body:
     id: what
     attributes:
       label: What happened
-      description: What you did, what you expected, and what happened instead.
+      description: What you did, and how the result differed from what you expected.
     validations:
       required: true
   - type: textarea
@@ -30,4 +30,4 @@ body:
     id: environment
     attributes:
       label: Environment
-      description: OS, Foundry and Bun versions, chain or fork block.
+      description: "Versions of the tools involved: Foundry, Bun, Node, Python or Claude Code. Add your OS and the chain or fork block."

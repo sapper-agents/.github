@@ -1,6 +1,6 @@
 # Code of conduct
 
-Sapper is built in the open with people from many backgrounds. We expect everyone who takes part in our repositories, issues, discussions and channels to keep it professional.
+Sapper is built in the open with people from many backgrounds. We expect everyone who takes part in our issues and pull requests to keep them professional.
 
 ## Expected behaviour
 

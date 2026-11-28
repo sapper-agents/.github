@@ -9,7 +9,7 @@ Please do not open a public issue.
 - Use **Report a vulnerability** under the Security tab of the affected repository, or
 - email **hello@sapperagents.com** with the subject line `SECURITY`.
 
-Include the affected repository and commit, the impact you observed, and the steps or transaction bundle that reproduce it. A failing Foundry test or a Sapper bundle is the fastest way for us to confirm.
+Include the affected repository and commit, and describe the impact you observed. Then show how to reproduce it: a failing Foundry test or a Sapper bundle is the fastest way for us to confirm.
 
 ## What to expect
 
@@ -20,7 +20,7 @@ Include the affected repository and commit, the impact you observed, and the ste
 | Fix or mitigation plan | agreed with you, based on severity |
 | Public disclosure | after a fix ships, coordinated with you |
 
-We credit reporters in the release notes unless you ask us not to.
+We credit reporters in the advisory for the fix, if they want credit.
 
 ## Scope
 

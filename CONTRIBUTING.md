@@ -11,17 +11,17 @@ Thank you for helping. This guide applies to every public Sapper repository; eac
 
 1. Fork the repository and create a branch from `main`.
 2. Keep each pull request to one change. Add or update tests that prove it.
-3. Run the full test suite locally, with the commands in the repository's README and CI. Contract changes must pass `forge test`, including fuzz and invariant suites; TypeScript changes must pass their tests and `tsc --noEmit`; Python changes must pass `pytest`.
-4. Write commit messages in the imperative mood, lowercase, under 72 characters: `fix rounding in checker share`.
+3. Run the tests locally with the commands in the repository's README. CI runs the same checks on every pull request, and we merge a change only when they pass.
+4. Give each commit a short subject in the imperative, all lowercase: `fix rounding in checker share`.
 5. Sign your commits. We accept SSH or GPG signatures; unsigned commits cannot be merged.
-6. Open the pull request with the template filled in. A maintainer reviews within a few business days.
+6. Open the pull request with the template filled in. A maintainer replies within a few business days.
 
 ## Standards we hold contributions to
 
-- **Contracts:** no upgradeability, no new privileged paths around withdrawals or refunds, custom errors that name the reason, and NatSpec only where the behaviour is not obvious from the code.
+- **Contracts:** no upgradeability, except the vendored ERC-8004 identity registry, which the deploy script places behind an upgradeable proxy on chains that have none. No new privileged paths around withdrawals or refunds. Custom errors name the reason, and NatSpec appears only where the behaviour is not obvious from the code.
 - **Accounting:** any change that moves funds keeps the conservation invariant and comes with a fuzz test.
 - **Determinism:** the replay engine must produce the same result hash for the same bundle on any machine. Changes that affect hashing need a test that pins the new output.
-- **Dependencies:** pinned versions only. Explain any new dependency in the pull request.
+- **Dependencies:** JavaScript and Solidity projects commit their lockfiles, and CI installs from them. Python packages declare version ranges instead. Explain any new dependency in the pull request.
 
 ## License
 
