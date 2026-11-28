@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
   <title id="title">How Sapper works</title>
-  <desc id="desc">Scout detects a change to a registered contract. Breaker tests it on a private fork. Staked Checkers replay the result independently. Sorter rates it, Fixer seals a private disclosure, and Payer settles the bounty from the owner's pot on Robinhood Chain.</desc>
+  <desc id="desc">Scout detects a change to a registered contract. Breaker tests it on a private fork. Staked Checkers, separate from the Breaker, replay it from scratch. Sorter rates it, Fixer seals a private disclosure, and Payer settles the bounty from the owner's pot on Robinhood Chain.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0L10 5L0 10z" fill="#57c9b9"/>
@@ -56,8 +56,8 @@
     <rect class="card" width="150" height="120" rx="12"/>
     <rect class="accent" x="18" y="22" width="18" height="3" rx="1.5"/>
     <text x="18" y="54" class="name">Checkers</text>
-    <text x="18" y="78" class="job">Staked, independent,</text>
-    <text x="18" y="96" class="job">replay from scratch</text>
+    <text x="18" y="78" class="job">Staked, replay the</text>
+    <text x="18" y="96" class="job">attack from scratch</text>
   </g>
 
   <g transform="translate(718 96)">
@@ -123,7 +123,7 @@
   <g transform="translate(952 404)">
     <text class="chain">Receipt log</text>
     <text y="24" class="chainjob">Anchored record of</text>
-    <text y="42" class="chainjob">every settled scan</text>
+    <text y="42" class="chainjob">every settled finding</text>
   </g>
 
   <path class="link" d="M114 216V376"/>
@@ -133,6 +133,6 @@
   <path class="link" d="M1010 330V376"/>
 
   <g transform="translate(52 504)">
-    <text class="job">Payouts split 80% to worker operators, 10% to the treasury, 5% to the agreeing Checkers and 5% set aside in a reserve.</text>
+    <text class="job">Payouts split 80% to worker operators (Sapper, until outside operators join), 10% to the treasury, 5% to the agreeing Checkers and 5% to a reserve.</text>
   </g>
 </svg>

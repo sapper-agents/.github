@@ -36,9 +36,9 @@ Everything here is MIT licensed.
 
 - **You set the rules.** Each watched contract carries the rules you declare, such as "vault assets never fall below deposits".
 - **Nothing touches your live contracts.** All testing runs on a fork pinned to the block where the change landed.
-- **You pay for proof.** A finding that fails an independent replay is worth nothing, and Low findings pay zero by default.
-- **Your funds stay yours.** Anything not held for a confirmed finding can be withdrawn at any time.
-- **Findings stay private.** Reproductions are sealed to your disclosure key; public records show only a fingerprint.
+- **You pay for proof.** A finding pays only after a staked Checker, separate from the Breaker, replays it from scratch. Low findings pay zero by default.
+- **Your funds stay yours.** Anything not locked for an open finding can be withdrawn at any time.
+- **Findings stay private.** Reproductions are sealed to your disclosure key, and until you mark a finding resolved, public records show only its fingerprint.
 
 A successful replay proves that one finding. It says nothing about the rest of your code, and Sapper does not replace an audit.
 
