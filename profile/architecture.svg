@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
   <title id="title">How Sapper works</title>
-  <desc id="desc">Scout detects a change to a registered contract. Breaker tests it on a private fork. Three to five staked Checkers, separate from the Breaker, replay it from scratch, and the majority decides. Sorter rates the finding and Fixer drafts a patch, with pause transaction data for urgent findings. Payer settles the bounty from the owner's pot on Robinhood Chain after the review window. Sapper runs the whole crew today.</desc>
+  <desc id="desc">Scout detects a change to a registered contract. Breaker tests it on a private fork. Three to five staked Checkers, separate from the Breaker, replay it from scratch, and the majority decides. Sorter rates the finding and Fixer drafts a patch, with pause transaction data for urgent findings. Payer settles the bounty from the owner's pot on Elysium after the review window. Sapper runs the whole crew today.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0L10 5L0 10z" fill="#57c9b9"/>
@@ -97,7 +97,7 @@
     <text x="16" y="37" class="job">Private copy of the chain at the change block</text>
   </g>
 
-  <text x="40" y="360" class="eyebrow">ON ROBINHOOD CHAIN · SETTLED IN USDG</text>
+  <text x="40" y="360" class="eyebrow">ON ELYSIUM · SETTLED IN USDC</text>
   <rect x="24" y="376" width="1152" height="160" rx="18" fill="#13222a" stroke="#24383b"/>
 
   <g transform="translate(52 404)">
