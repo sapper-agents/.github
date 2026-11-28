@@ -5,4 +5,4 @@ contact_links:
     about: Please report security issues privately.
   - name: Documentation
     url: https://sapperagents.com/docs
-    about: How Sapper works, its guarantees and its limits.
+    about: How Sapper works and where its limits are.

@@ -4,7 +4,7 @@ labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: "Security issues go through the security policy, not here."
+      value: "Report security issues privately, through the [security policy](https://github.com/sapper-agents/.github/blob/main/SECURITY.md)."
   - type: textarea
     id: what
     attributes:
